@@ -112,6 +112,7 @@ Sem internet, o launcher abre a versão já instalada.
 | The Forgotten Hollow | Masmorra de dois andares com Dreadfang, Varkon e Malakar | ✅ Pronto, em polimento |
 | Polimento da demo | Balanceamento, trilhas sonoras dos chefes, arte final dos itens e menus | 🔨 Em andamento |
 | Distribuição | Launcher com atualização automática e builds para testes | 🔨 Em andamento |
+| Resoluções 1080p e 1440p | Escolher a resolução nas opções, com a interface (HUD, inventário, menus e mapa) bem ajustada em 1920×1080 e 2560×1440, em janela ou tela cheia | 📋 Próximo |
 | Campanha | Três a quatro atos feitos à mão, novas regiões e novas classes | 📋 Planejado |
 | Endgame | Mapas procedurais montados com salas prontas e chefes mais fortes | 📋 Planejado |
 | Online | Cooperativo de até quatro jogadores e mercado entre jogadores | 💭 Em estudo |
